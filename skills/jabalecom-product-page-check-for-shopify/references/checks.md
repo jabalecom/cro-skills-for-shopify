@@ -1,6 +1,6 @@
 # 24 checks
 
-Levels: 1 stops the sale. 2 makes shoppers doubt. 3 is an idea to test. Look at a phone first, about 390 px wide. The first screen is
+Levels: 1 stops the sale. 2 makes shoppers doubt. Look at a phone first, about 390 px wide. The first screen is
 about 660 px high, because the browser bars take the rest.
 
 From screenshots you cannot fully judge 8 (the photo after a tap on a color), 11, 17, 19 and 20 (photos and reviews you do not see), 21 (closed answers), 22 (a timer that starts again) and 23. List them under "I could not see".
@@ -26,7 +26,7 @@ From screenshots you cannot fully judge 8 (the photo after a tap on a color), 11
 | 10 | 1 | Button words | "Add to cart", "Add to bag" or "Buy now". Not "Submit", not a slogan |
 | 11 | 2 | Button in reach | After a long scroll the shopper can still add with one tap |
 | 12 | 1 | Arrival | A date or a number of days shows next to the button |
-| 13 | 1 | Delivery cost | The cost, or the amount for free delivery, shows before the checkout |
+| 13 | 1 | Delivery cost | The cost, or the amount for free delivery, shows on the product page |
 | 14 | 1 | Returns | Days and one condition in one line next to the button |
 | 15 | 2 | Payment | The ways to pay show as small marks |
 | 16 | 2 | Size help | For clothes, shoes, rings and furniture: a size table or a drawing, one tap from the options |
@@ -53,7 +53,7 @@ From screenshots you cannot fully judge 8 (the photo after a tap on a color), 11
 
 | The shopper says | Look at |
 |---|---|
-| "I was not sure it would arrive in time" | 12, 13 |
+| "I was not sure it would arrive in time" | 12, 17 |
 | "I did not know my size" | 16, 19, 21 |
 | "I wanted to compare first" | 5, 18, 21 |
 | "The price jumped at the checkout" | 13, 17 |

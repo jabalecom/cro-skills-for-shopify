@@ -1,4 +1,4 @@
-# Small snippets for any theme
+# Small snippets for themes with a Custom Liquid block
 
 For themes with a "Custom Liquid" block (most free and paid themes since 2021).
 

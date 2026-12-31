@@ -1,6 +1,6 @@
 # The numbers
 
-Two reports in Shopify admin, Analytics, Reports. Take the last 30 days.
+These reports are in Shopify admin, Analytics, Reports. Take the last 30 days.
 
 **One product: "Sessions by product".** It shows how many visits saw the product and how many put it in the cart. Use it for
 the page you are fixing. The report opens on the last 7 days, so change the dates. Its numbers start on 21 September 2026. Not
@@ -16,7 +16,8 @@ weakest first.
 | Reached checkout | visits where the shopper typed or clicked in the checkout |
 | Completed checkout | visits that ended in an order |
 
-Divide each step by the one before it. Then look where most shoppers leave.
+Divide each step by the one before it. Compare each result with your own month before. The step that got worse comes first. In
+almost every store most visits end before the cart, so that alone is no finding.
 
 | Sign | Likely reason | First look |
 |---|---|---|

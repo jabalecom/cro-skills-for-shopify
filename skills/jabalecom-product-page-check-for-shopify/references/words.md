@@ -19,9 +19,9 @@ Write with the owner's facts. Short sentences. The shopper's words, not the make
 3. How it feels or works in use.
 4. What to know before buying: size, care, or who should pick something else.
 
-Example: "A linen overshirt for warm days when a jacket is too much. The cloth is 190 gsm, heavy enough to hold its shape
-and light enough to dry overnight. Wear it open over a tee or buttoned with trousers. It is cut relaxed: take one size
-down for a close fit."
+Example with made up facts, do not copy them: "A linen overshirt for warm days when a jacket is too much. The cloth is 190
+gsm, heavy enough to hold its shape and light enough to dry overnight. Wear it open over a tee or buttoned with trousers. It
+is cut relaxed: take one size down for a close fit."
 
 ## Photos, in this order
 

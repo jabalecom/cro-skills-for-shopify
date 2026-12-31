@@ -12,7 +12,7 @@
       "name": "jabalecom-sales-checks-for-shopify",
       "source": "./",
       "description": "Two checks for Shopify store owners. When sales dropped: shows which number made them fall and gives three checks for today. When visitors do not buy: checks the product page and gives three fixes with the words to paste. Works from typed numbers, screenshots or a link. Text only, no access to the store needed.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "keywords": [
         "shopify",

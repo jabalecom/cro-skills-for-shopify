@@ -20,6 +20,7 @@ Give the owner three, not the whole list. The limits in the pass rules are rules
 | One device | 2 Test buy on that device | 6 List of changes | The product page on that device |
 | Inside the limit for chance | Analytics page, 90 days | 2 Test buy | 6 List of changes |
 | Never had orders | Report "Conversion rate breakdown" | 1 Store open | 2 Test buy |
+| Orders, one period only | 2 Test buy | 4 Delivery | The product page |
 
 ## Reports as a check
 
@@ -35,7 +36,7 @@ Open: Analytics, Reports, the name of the report, both periods.
 | "Conversion rate breakdown", when the store never had orders | Last 30 days, one period only. People reach the checkout | The last step that still has visits is the place. No carts: the product page. Carts and no orders: test buy, payment, delivery |
 | "Orders over time" | "Average units ordered" is within 5% of before | Fewer products in an order. Look for a bundle, an extra product or an amount for free delivery that changed |
 | "Sales by discount codes" | No new discount, and no discount with a much bigger share of the sales than before | Look at this discount first: who has the code, and does it work together with another one |
-| Analytics page, last 90 days against the 90 days before | The fall in orders is inside the limit in "Chance", calculation.md, and no period holds a season or a sale | Not chance. A season or a sale in one of the two periods: compare with the previous year, orders and sales only. No season and no sale: the drop is real, do the calculation again. When a period starts before 24 September 2026, use only orders and average order value |
+| Analytics page, last 90 days against the 90 days before | The fall in orders is inside the limit in "Chance", calculation.md, and no period holds a season or a sale | A season or a sale in one of the two periods: compare with the previous year, orders and sales only. No season and no sale: the fall is not chance, do the calculation again. When a period starts before 24 September 2026, use only orders and average order value |
 
 ## 1. Store open
 
@@ -71,7 +72,9 @@ Open: Analytics, Reports, the name of the report, both periods.
 - Pass: a delivery price shows, it is the price on the product page, and the price and the amount for free delivery are the
   same as in the period before.
 - If it fails: "Shipping not available" in the checkout has three common reasons. The country has no rate. The product is in
-  the wrong shipping profile. Or the stock is at a location that does not send online orders.
+  the wrong shipping profile. Or the stock is at a location that does not send online orders. Another price than on
+  the product page: make them the same. A new price or a new amount for free delivery: this change is the first suspect.
+  Compare its day with the first bad day.
 
 ## 5. Stock and price
 

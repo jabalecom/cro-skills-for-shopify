@@ -22,7 +22,7 @@ numbers in it. Check the reason yourself.
 ## A. Sessions
 
 Report: "Performance by marketing channel", the column Sessions. It has a row for each source and splits paid and free visits. Its
-numbers are higher than on the Analytics page, so compare it only with itself, from 21 September 2026 on. Look for the source that
+numbers are higher than on the Analytics page, so compare it only with itself, from 24 September 2026 on. Look for the source that
 lost the most visits. Count visits, not percent: a source that lost 900 of 3,000 visits matters more than one that lost 9 of 10.
 
 | Source that fell | Likely | Check |
@@ -81,9 +81,13 @@ Phones fell and computers did not: a fault of the page on a phone is likely. Che
 ## E. Visitors but no sales
 
 The store never had orders, or there is no earlier period. There is no drop to split, so look at the steps. Use the answer
-form without the three lines for the numbers, with the set "Never had orders" from checks.md.
+form without the three lines for the numbers. No orders at all: the set "Never had orders" from checks.md and points 1 to 4.
+Some orders, but one period only: point 5.
 
 1. Report "Conversion rate breakdown", last 30 days. Look for the last step that still has visits.
 2. Fewer than about 300 visits: too early to judge by numbers. Offer the product page check.
 3. No carts: the product page, the price, or visitors who do not want this product. Offer the product page check.
 4. Carts and no orders: checks 2, 3 and 4 in checks.md.
+5. Some orders, but one period only: the set "Orders, one period only" from checks.md. Divide each step by the step before it
+   and write these results in place of the three lines. Say that one period cannot show a drop. At the end ask for the same
+   numbers of the period before.

@@ -29,9 +29,9 @@ Free. MIT license. Plain text files: no app, no sign up, no access to your store
 /plugin install jabalecom-sales-checks-for-shopify@jabalecom
 ```
 
-**ChatGPT.** Download the zip and attach it to a new chat. Write: *Open the zip, read SKILL.md of the product page check first and follow it. Check my product page.* On Business, Enterprise and Edu plans you can keep a check: zip one of the two folders in `skills`, then open Plugins, Skills, Add, Upload from your computer.
+**ChatGPT.** Download this repository as a zip (Code, Download ZIP) and attach it to a new chat. Write: *Open the zip, read SKILL.md of the product page check first and follow it. Check my product page.* On Business, Enterprise and Edu plans you can keep a check: zip one of the two folders in `skills`, then open Plugins, Skills, Add, Upload from your computer.
 
-**Gemini.** On a computer, unzip the file. In Gemini open Customize, Skills, Create, Upload, and pick one of the two folders in `skills`.
+**Gemini.** On a computer, download the same zip and unzip it. In Gemini open Customize, Skills, Create, Upload, and pick one of the two folders in `skills`.
 
 **Codex, Cursor and other agents**
 
@@ -72,7 +72,7 @@ I could not see: your third photo, any reviews further down, the cart, and the s
 of the page.
 ```
 
-On our own sample store NOVEM, the page of the Wool Blazer went from 15 to 23 of the 24 checks after the fixes.
+On our own sample store NOVEM, the page of the Wool Blazer went from 15 to 23 of the 24 checks. That took more repairs than the three fixes of one answer.
 
 ## Sample: sales drop check
 

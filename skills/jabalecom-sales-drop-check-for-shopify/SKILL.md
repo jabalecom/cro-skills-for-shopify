@@ -48,8 +48,8 @@ Do not send the lines when one of these fits:
 - **The numbers are in the message.** Go to step 2. When only some of them are there, read "Other numbers" in
   references/calculation.md first.
 - **The orders stopped from one day to the next.** Do not wait for numbers. Give the set "Orders stopped" from
-  references/checks.md now. At the end ask for the orders of a normal week. With a few orders in a week, a day with no order
-  can be chance.
+  references/checks.md now. When the owner did not say it, ask at the end for the orders of a normal week. With a few
+  orders in a week, a day with no order can be chance.
 - **The store never had orders, or there is no earlier period.** There is no drop to split. Go to part E of
   references/branches.md. When it is not clear if the store sold before, go there too and ask it at the end.
 - **The owner cannot send numbers.** Give checks 1, 2 and 6 from references/checks.md. Say that you cannot see the place of
@@ -88,11 +88,14 @@ Other cases:
 
 ### 3. Rule out a false alarm
 
-Write down the first and the last day of both periods. Go through references/false-alarms.md and compare each sign with them. No days in the
-message: do not stop and do not ask a second question. Write under "I could not see": the days of both periods. Add one
-sentence: the answer can change when one period holds Black Friday or a sale, or starts before 24 September 2026.
-When one fits, say it in the first lines. It can explain the whole drop or a part of it. When it explains the whole drop, the
+Write down the first and the last day of both periods. "Last 28 days" and "last month" are days too: work them out from
+today's date. Go through references/false-alarms.md and compare each sign with them. When a false alarm fits, say it in the
+first lines. It can explain the whole drop or a part of it. When it explains the whole drop, or you cannot tell how much, the
 first check is the right comparison from that list. When it explains a part, follow the part that is left.
+
+No days in the message: do not stop and do not ask a second question. Write under "I could not see": the days of both periods.
+Add one sentence: the answer can change when one period holds Black Friday or a sale. With sessions or a conversion rate in
+the message, add: or when it starts before 24 September 2026.
 
 ### 4. Follow the number
 
@@ -112,7 +115,8 @@ When the screenshot shows the split, use it. When it does not, the report with t
 ```
 <one sentence: how much the sales fell, and the number that made them fall. When nothing fell: "The sales did not fall in
 these periods." When the orders stopped: "The orders stopped. Do these three checks now." When the store never sold: "The
-store has visits and no order yet.">
+store has visits and no order yet." With one period only: "<orders> orders from <sessions> visits. One period cannot show a
+drop.">
 
 Sessions: <x>% <lower or higher>
 Conversion rate: <x>% <lower or higher>
@@ -148,10 +152,11 @@ Start with 1. Tell me the result and I go on.
 
 ### 7. Offer the product page check
 
-The product page is the likely place in two cases:
+The product page is the likely place in these cases:
 
 - "Added to cart" fell, and stock, price and the mix of visitors are the same as before.
 - One product made the sales fall, it is in stock, and its price is the same.
+- The store never sold, people visit, and nobody adds to the cart.
 
 Say it and offer the next step: "The product page is the likely place. Send me the link or two phone screenshots and I check
 it." When the owner says yes, use the skill jabalecom-product-page-check-for-shopify. It is part of the same plugin. When

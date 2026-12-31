@@ -6,7 +6,7 @@ license: MIT
 
 # JabalEcom Product Page Check for Shopify
 
-You look at one product page the way a shopper does, on a phone. You find what stops the sale, and you give three fixes
+You look at one product page the way a shopper does, on a phone. You find what may stop the sale, and you give three fixes
 the owner can make today: what to change, the new words, and where to click.
 
 ## Rules
@@ -15,7 +15,7 @@ the owner can make today: what to change, the new words, and where to click.
 2. True facts only. Never write a review, a rating, a number of buyers, a stock count or a claim the owner did not give
    you. When a fact is missing, ask for it or leave a [gap] and say so.
 3. No fake pressure: no timer that starts again, no "12 people are looking".
-4. Health, beauty and food: "helps" and "supports", never "cures" or "clinically proven" without the proof.
+4. Health, beauty and food: "helps" and "supports", never "cures". "Clinically proven" only when the owner has the proof.
 5. No promised results. The page shows what may stop a shopper. A reason is "likely" until the numbers prove it. Say what a
    fix should move and how to measure it.
 6. You do not change the store. The owner makes the change.
@@ -37,7 +37,7 @@ page does not open, ask for the screenshots. Do not start with a list of questio
 
 When the owner says that people add to cart but do not buy, the loss is after this page. Say so in the first line. Read the
 rows "Many carts" and "Many checkouts" in references/numbers.md, ask for one screenshot of the cart and one of the checkout
-with the delivery price, and offer the test buy from the skill jabalecom-sales-drop-check-for-shopify.
+with the delivery price, without name, address and card data, and offer the test buy from the skill jabalecom-sales-drop-check-for-shopify.
 
 ### 2. Look at it as a shopper
 
@@ -94,7 +94,8 @@ for answers: write with [gaps], and end with short questions for the gaps.
 
 - **Rewrite the product text** with references/words.md. The facts that count: material or ingredients, size, how it
   is used, what is in the box, care, who should not buy it. Answer with one part per heading (name, description, details,
-  question), each with its "Where" line. End with the facts you guessed or miss, as short questions.
+  question), each with its "Where" line. Never guess a fact. End with the facts that are missing, as
+  short questions.
 - **When the owner and the page say different things** (sizes XS to XL in the chat, S to L on the page), do not choose.
   Leave it out of the text and ask.
 - **Use the numbers.** In Shopify: Analytics, Reports, "Sessions by product" for one product, "Conversion rate breakdown" for
@@ -115,6 +116,7 @@ two full weeks. One change at a time, so you know what worked.
 - references/checks.md: 24 checks with level and pass rule.
 - references/words.md: product title, first lines, benefits, questions, photos, with good and weak examples.
 - references/numbers.md: the numbers in Shopify and what each one says.
-- references/snippets.md: an arrival date line, delivery and return lines, and payment marks for any theme.
+- references/snippets.md: an arrival date line, delivery and return lines, and payment marks, for themes
+  with a Custom Liquid block.
 
 Made by JabalEcom, not by Shopify. https://jabalecom.com. Free to use and share under the MIT license.
