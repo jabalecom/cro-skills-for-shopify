@@ -4,10 +4,10 @@ Go through this list before you name a problem. The dates are from Shopify's hel
 
 | False alarm | Sign | Do this |
 |---|---|---|
-| New way of counting sessions, 21 to 23 September 2026 | One period is before these days, the other is after. Sessions or conversion rate jump, orders do not | Compare orders and average order value only. For sessions and conversion rate, use days after 23 September 2026 |
+| New way of counting sessions, 21 to 23 September 2026 | One period is before these days, the other is after. Sessions or conversion rate jump, orders do not | Compare orders and average order value only. Say that sessions and conversion rate are both not safe here, and take the test buy as one of the three checks. For sessions and conversion rate, use days after 23 September 2026 |
 | Marketing reports count more sessions, since 8 December 2026 | The rate in "Performance by marketing channel" is lower than the rate on the Analytics page | Read the rate in "Conversion rate over time". Do not mix the two reports |
 | New names for sources, 18 October 2026 | One source is gone and a new one is there: Twitter and X, an email tool and Gmail. "Unattributed" has fewer visits and "Direct" has more | Add the old name and the new name together. Do not count "Unattributed" and "Direct" as lost or new visits |
-| Season | One period holds Black Friday, Christmas, Ramadan, Eid or another big week of this store | Comparison menu, Previous year. Read orders and sales only, because sessions were counted in another way before 21 September 2026 |
+| Season | One period holds Black Friday, Christmas, Ramadan, Eid or another big week of this store | Comparison menu, Previous year. Read orders and sales only, because sessions were counted in another way before 21 September 2026. Big days move: Cyber Monday was 1 December in 2025 and 30 November in 2026, and Ramadan and Eid come about 11 days earlier each year. When such a day is in one of the two years only, choose days without it |
 | A sale or a launch ended | The period before was much higher than usual | Compare with four normal weeks before the sale |
 | Chance | The fall in orders is smaller than the limit | "Chance" in calculation.md |
 | Days do not match | Today is in one period, or 30 days stand against 28 | 28 days without today, against the 28 days before |

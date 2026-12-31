@@ -5,6 +5,8 @@ about 660 px high, because the browser bars take the rest.
 
 From screenshots you cannot fully judge 8 (the photo after a tap on a color), 11, 17, 19 and 20 (photos and reviews you do not see), 21 (closed answers), 22 (a timer that starts again) and 23. List them under "I could not see".
 
+When the owner pastes all the text of the page, a part that is not in it, for example the words of the reviews, is missing on the page. Say so.
+
 ## First screen
 
 | No. | Level | Check | Pass when |

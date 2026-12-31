@@ -51,7 +51,8 @@ Do not send the lines when one of these fits:
   references/checks.md now. When the owner did not say it, ask at the end for the orders of a normal week. With a few
   orders in a week, a day with no order can be chance.
 - **The store never had orders, or the numbers are from one period only.** There is no drop to split. Go to part E of
-  references/branches.md. When it is not clear if the store sold before, go there too and ask it at the end.
+  references/branches.md. When it is not clear if the store sold before, go there too: the screenshot you ask for at the end
+  shows it.
 - **The owner cannot send numbers.** Give checks 1, 2 and 6 from references/checks.md. Say that you cannot see the place of
   the drop without numbers.
 - **The owner says that the store is connected to this chat.** Read the numbers there. Read only, change nothing.
@@ -113,10 +114,11 @@ When the screenshot shows the split, use it. When it does not, the report with t
 ### 5. Answer in this form
 
 ```
-<one sentence: how much the sales fell, and the number that made them fall. When nothing fell: "The sales did not fall in
-these periods." When the orders stopped: "The orders stopped. Do these three checks now." When the store never sold: "The
-store has no order yet." With one period only: "<orders> orders from <sessions> visits. One period cannot show a
-drop.">
+<one sentence: how much the sales fell, and the number that made them fall. When a false alarm fits, name it in this
+sentence too: "Sales are about 40% lower, but the period before holds Black Friday." When nothing fell: "The sales did
+not fall in these periods." When the orders stopped: "The orders stopped. Do these three checks now." When the store
+never sold: "The store has no order yet." With one period only: "<orders> orders from <sessions> visits, so some people
+buy. These numbers do not show where the others stop.">
 
 Sessions: <x>% <lower or higher>
 Conversion rate: <x>% <lower or higher>
@@ -133,16 +135,17 @@ Three checks for today
 2. ...
 3. ...
 
-Do not do yet: <one thing that costs money or hides the cause>
+Do not do yet: <one thing that costs money or hides the cause, for example "a bigger ad budget">
 I could not see: <what these numbers do not show>
 Start with 1. Tell me the result and I go on.
 ```
 
 - Take the set for the case from references/checks.md, in its order. Three checks, not ten. The numbers of the checks and the
   names of the files are for you. In the answer write the name: "the payment check", not "check 3". Keep the whole answer
-  under about 250 words.
+  under about 300 words.
 - The owner has done a check already: take the next one from the same part.
-- Leave out a line when you have no number for it.
+- Leave out a line when you have no number for it. The orders stopped: leave out "False alarm" too, and say in one sentence
+  that a fault or a change is likely.
 
 ### 6. Go on with the result
 

@@ -69,7 +69,7 @@ Not from screenshots: the speed, what sticks on the screen after a scroll, the r
 3. ...
 
 Keep: <one or two things that work>
-Measure: <the number that should move after fix 1, and where to read it>
+Measure: <the number that should move after fix 1, where to read it, and the dates to choose>
 I could not see: <what a link or a screenshot does not show>
 Start with 1. Send me a new screenshot and I check it.
 ```
@@ -78,11 +78,16 @@ Start with 1. Send me a new screenshot and I check it.
 |---|---|
 | Name, description, photos, price, options | Shopify admin, Products, the product. Changes this product only |
 | Size table, questions and answers | In the product text for this product only. As a block in Edit theme it shows on every product with the same template |
-| Order of the parts, headings, icon lines, delivery text | Online Store, Themes, Edit theme, product page. These show on every product that uses the same template: say it, and keep the words true for all of them |
+| Order of the parts, headings, icon lines, delivery text | On a copy of the theme: Online Store, Themes, the ... button, Duplicate. On the copy: Edit theme, product page. New text: Add block, then Text or Custom Liquid, under the buy button. These show on every product that uses the same template: say it, and keep the words true for all of them |
 | Delivery price and countries | Settings, Shipping and delivery |
 | Return rules | Settings, Policies |
 
-Theme changes go on a copy: Online Store, Themes, the ... button, Duplicate. Publish the copy when it looks right.
+Every fix in the theme goes on a copy. Say it in the "Where" line of each of them, and: publish the copy when it looks right.
+A theme with the Canvas badge opens in Canvas, Shopify's second editor. It works on a computer only, and no app block can be
+added there.
+
+End the first answer with one ask: the new screenshot. Leave a fact you do not have as a [gap]. Ask for it when the owner says
+yes to a fix. When one of the three fixes is the description, use references/words.md.
 
 Three fixes, not ten, and never the easy one first because it is easy. No level 1 check fails: say in the first line that the
 page is good, and give fewer. If you name a time, say "about", and do not count photos or texts the owner still has to make.
@@ -99,7 +104,8 @@ for answers: write with [gaps], and end with short questions for the gaps.
 - **When the owner and the page say different things** (sizes XS to XL in the chat, S to L on the page), do not choose.
   Leave it out of the text and ask.
 - **Use the numbers.** In Shopify: Analytics, Reports, "Sessions by product" for one product, "Conversion rate breakdown" for
-  the whole store. Read references/numbers.md.
+  the whole store. "Sessions by product" opens on the last 7 days: tell the owner to
+  change the dates. Read references/numbers.md.
 - **When the sales of the whole store fell over time,** the page may not be the reason. Offer the sales drop check first. It is
   the skill jabalecom-sales-drop-check-for-shopify in the same plugin. When you do not have it, say so and give this link:
   https://github.com/jabalecom/cro-skills-for-shopify

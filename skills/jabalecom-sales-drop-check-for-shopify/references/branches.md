@@ -21,9 +21,16 @@ numbers in it. Check the reason yourself.
 
 ## A. Sessions
 
-Report: "Performance by marketing channel", the column Sessions. It has a row for each source and splits paid and free visits. Its
-numbers are higher than on the Analytics page, so compare it only with itself, from 24 September 2026 on. Look for the source that
-lost the most visits. Count visits, not percent: a source that lost 900 of 3,000 visits matters more than one that lost 9 of 10.
+Report: "Performance by marketing channel". It has a row for each source, splits paid and free visits, and shows Sessions and
+Orders. Read both columns, because the source that lost the most visits is not always the one that lost the buyers.
+
+1. The source that lost the most orders is the place. Count orders, not percent.
+2. Each source lost only a few orders: take the one that lost the most visits, and write "likely".
+3. Leave out "Direct" and "Unattributed". In this report an order counts for the last source that is not direct, and an order
+   in "Unattributed" has no visit.
+
+Its sessions are higher than on the Analytics page. Compare them only with this report, and only for days from 24 September
+2026 on. When a period starts before that day, compare the orders of each source and leave the sessions out.
 
 | Source that fell | Likely | Check |
 |---|---|---|
@@ -89,5 +96,7 @@ Some orders, but one period only: point 5.
 3. No carts: the product page, the price, or visitors who do not want this product. Offer the product page check.
 4. Carts and no orders: checks 2, 3 and 4 in checks.md.
 5. Some orders, but one period only: the set "Orders, one period only" from checks.md. Divide each step by the step before it
-   and write these results in place of the three lines. Say that one period cannot show a drop. At the end ask for the same
-   numbers of the period before.
+   and write these results in place of the three lines. Leave out "False alarm" and "Likely" when you have two totals only: they
+   do not show where people stop. At the end ask for one thing: a screenshot of "Conversion rate breakdown" with both periods.
+   When the period before holds a big sale, such as Black Friday, say so and take four normal weeks. When the owner speaks of
+   a drop, add: one period cannot show a drop.
