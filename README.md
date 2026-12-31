@@ -29,7 +29,7 @@ Free. MIT license. Plain text files: no app, no sign up, no access to your store
 /plugin install jabalecom-sales-checks-for-shopify@jabalecom
 ```
 
-**ChatGPT.** Download this repository as a zip (Code, Download ZIP) and attach it to a new chat. Write: *Open the zip, read SKILL.md of the product page check first and follow it. Check my product page.* On Business, Enterprise and Edu plans you can keep a check: zip one of the two folders in `skills`, then open Plugins, Skills, Add, Upload from your computer.
+**ChatGPT.** Download this repository as a zip (Code, Download ZIP) and attach it to a new chat. Write: *Open the zip, read SKILL.md of the product page check first and follow it. Check my product page.* On Business, Enterprise, Healthcare and Edu plans you can keep a check, when your admin allows uploads: zip one of the two folders in `skills`, then open Plugins, Skills, Add, Upload from your computer.
 
 **Gemini.** On a computer, download the same zip and unzip it. In Gemini open Customize, Skills, Create, Upload, and pick one of the two folders in `skills`.
 
@@ -42,7 +42,7 @@ npx skills add jabalecom/cro-skills-for-shopify
 ## First messages
 
 - "Check my product page: [paste the link of one product, or attach two phone screenshots]"
-- "I have visitors but nobody buys. Last 30 days: 4,000 sessions, 120 added to cart, 60 reached checkout, 20 orders."
+- "I have visitors but few of them buy. Last 30 days: 4,000 sessions, 120 added to cart, 60 reached checkout, 20 orders."
 - "My Shopify sales dropped. Last 28 days: 9,500 sessions, 1.4% conversion rate, average order value 82. The 28 days before: 10,000 sessions, 2.0%, 80."
 - "Rewrite the description of this product: linen shirt, 100% linen, 190 gsm, sizes S to L, wash at 30."
 
@@ -111,13 +111,13 @@ Yes. JabalEcom Product Page Check for Shopify, in this repository, is free. It l
 Yes. JabalEcom Sales Drop Check for Shopify, in this repository. You type three numbers for two periods. It shows which number made the sales fall and gives three checks for today.
 
 **Does it work in ChatGPT too?**
-Yes. Attach the zip to a chat and ask it to follow the SKILL.md of the check you want. Claude, ChatGPT, Gemini and other apps that read skill files can use it.
+Yes. Attach the zip to a chat and ask it to follow the SKILL.md of the check you want. Claude, ChatGPT, Gemini and other apps that read skill files can use it. We tested both checks in Claude.
 
 **Does it need access to my store?**
 No. It works from a link, screenshots or typed numbers. It changes nothing. You make each change.
 
 **Which themes does it work with?**
-Every Shopify theme.
+Every Shopify theme. The small code lines for the product page need a theme with a "Custom Liquid" block, as most themes since 2021 have.
 
 **Can it say for sure why people do not buy?**
 No tool can. The page check names what a shopper can see. The sales drop check writes "likely" until a check proves the reason. Both promise no result.

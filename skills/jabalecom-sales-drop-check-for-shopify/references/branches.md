@@ -80,7 +80,7 @@ Phones fell and computers did not: a fault of the page on a phone is likely. Che
 
 ## E. Visitors but no sales
 
-The store never had orders, or there is no earlier period. There is no drop to split, so look at the steps. Use the answer
+The store never had orders, or the numbers are from one period only. There is no drop to split, so look at the steps. Use the answer
 form without the three lines for the numbers. No orders at all: the set "Never had orders" from checks.md and points 1 to 4.
 Some orders, but one period only: point 5.
 
