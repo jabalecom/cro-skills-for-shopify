@@ -1,0 +1,25 @@
+{
+  "name": "jabalecom-sales-checks-for-shopify",
+  "displayName": "JabalEcom Sales Checks for Shopify",
+  "version": "1.0.0",
+  "description": "Two checks for Shopify store owners. When sales dropped: shows which number made them fall and gives three checks for today. When visitors do not buy: checks the product page and gives three fixes with the words to paste. Works from typed numbers, screenshots or a link. Text only, no access to the store needed.",
+  "author": {
+    "name": "JabalEcom",
+    "email": "support@jabalecom.com",
+    "url": "https://jabalecom.com"
+  },
+  "homepage": "https://jabalecom.com/pages/claude-skills-for-shopify",
+  "documentationUrl": "https://jabalecom.com/pages/claude-skills-for-shopify",
+  "supportUrl": "https://jabalecom.com/pages/contact",
+  "license": "MIT",
+  "keywords": [
+    "shopify",
+    "sales-drop",
+    "conversion-rate",
+    "product-page",
+    "ecommerce",
+    "store-analytics"
+  ],
+  "repository": "https://github.com/jabalecom/cro-skills-for-shopify",
+  "icon": "./assets/icon.png"
+}

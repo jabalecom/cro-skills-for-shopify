@@ -1,0 +1,28 @@
+{
+  "name": "jabalecom",
+  "owner": {
+    "name": "JabalEcom",
+    "email": "support@jabalecom.com"
+  },
+  "metadata": {
+    "description": "Free Shopify checks for store owners: product page check and sales drop check"
+  },
+  "plugins": [
+    {
+      "name": "jabalecom-sales-checks-for-shopify",
+      "source": "./",
+      "description": "Two checks for Shopify store owners. When sales dropped: shows which number made them fall and gives three checks for today. When visitors do not buy: checks the product page and gives three fixes with the words to paste. Works from typed numbers, screenshots or a link. Text only, no access to the store needed.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": [
+        "shopify",
+        "sales-drop",
+        "conversion-rate",
+        "product-page",
+        "ecommerce",
+        "store-analytics"
+      ],
+      "homepage": "https://jabalecom.com/pages/claude-skills-for-shopify"
+    }
+  ]
+}
